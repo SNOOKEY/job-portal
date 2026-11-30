@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-11-29T07:52:02.099500+00:00",
-  "duration_seconds": 19.56,
+  "timestamp": "2026-11-30T08:54:04.920587+00:00",
+  "duration_seconds": 15.33,
   "pipeline_status": "success",
   "counts": {
-    "raw_fetched": 366,
-    "duplicates_removed": 29,
-    "unique_active_jobs": 337
+    "raw_fetched": 362,
+    "duplicates_removed": 28,
+    "unique_active_jobs": 334
   },
   "cost_and_tokens": {
     "tagging_mode": "gemini-2.5-flash (thinking budget: 0)",
-    "total_posts_live": 337,
-    "delta_cached_posts": 337,
-    "newly_tagged_posts": 0,
+    "total_posts_live": 334,
+    "delta_cached_posts": 325,
+    "newly_tagged_posts": 9,
     "input_tokens": 0,
     "output_tokens": 0,
     "total_tokens": 0,
     "run_cost_usd": 0.0,
     "run_cost_inr": 0.0,
-    "projected_cost_per_1000_posts_usd": 0.1295,
-    "projected_cost_per_1000_posts_inr": 11.2,
+    "projected_cost_per_1000_posts_usd": 0.0,
+    "projected_cost_per_1000_posts_inr": 0.0,
     "pricing_reference": {
       "model": "gemini-2.5-flash",
       "thinking_budget": 0,
@@ -29,11 +29,11 @@
   },
   "distributions": {
     "by_role": {
-      "Other": 184,
-      "Operations & HR": 27,
-      "Product": 27,
-      "Sales & BD": 26,
-      "Software Engineering": 21,
+      "Other": 186,
+      "Sales & BD": 27,
+      "Product": 26,
+      "Operations & HR": 25,
+      "Software Engineering": 18,
       "Marketing & Growth": 16,
       "AI / ML": 14,
       "Design": 10,
@@ -41,8 +41,8 @@
       "DevOps / Cloud": 2
     },
     "by_city": {
-      "Bengaluru": 134,
-      "Delhi NCR": 102,
+      "Bengaluru": 132,
+      "Delhi NCR": 101,
       "Other": 49,
       "Mumbai": 32,
       "Remote (India)": 5,
@@ -54,16 +54,16 @@
     "by_experience": {
       "Senior": 201,
       "Fresher": 102,
-      "Mid-Level": 24,
-      "Internship": 10
+      "Mid-Level": 22,
+      "Internship": 9
     },
     "by_job_type": {
-      "Full-Time Fresher": 327,
-      "Internship": 10
+      "Full-Time Fresher": 325,
+      "Internship": 9
     },
     "by_source": {
-      "Lever": 252,
-      "Greenhouse": 73,
+      "Lever": 250,
+      "Greenhouse": 72,
       "Ashby": 8,
       "Boolean Dork (jobs.ashbyhq.com/ramp)": 3,
       "Boolean Dork (jobs.lever.co/meesho)": 1
