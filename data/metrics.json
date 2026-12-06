@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-05T08:17:52.218202+00:00",
-  "duration_seconds": 24.89,
+  "timestamp": "2026-12-06T08:01:25.650013+00:00",
+  "duration_seconds": 46.25,
   "pipeline_status": "success",
   "counts": {
-    "raw_fetched": 302,
-    "duplicates_removed": 26,
-    "unique_active_jobs": 276
+    "raw_fetched": 180,
+    "duplicates_removed": 17,
+    "unique_active_jobs": 163
   },
   "cost_and_tokens": {
     "tagging_mode": "gemini-2.5-flash (thinking budget: 0)",
-    "total_posts_live": 276,
-    "delta_cached_posts": 269,
-    "newly_tagged_posts": 7,
-    "input_tokens": 1001,
-    "output_tokens": 581,
-    "total_tokens": 1582,
-    "run_cost_usd": 0.001753,
-    "run_cost_inr": 0.1516,
-    "projected_cost_per_1000_posts_usd": 0.2504,
-    "projected_cost_per_1000_posts_inr": 21.66,
+    "total_posts_live": 163,
+    "delta_cached_posts": 114,
+    "newly_tagged_posts": 49,
+    "input_tokens": 4258,
+    "output_tokens": 3976,
+    "total_tokens": 8234,
+    "run_cost_usd": 0.011217,
+    "run_cost_inr": 0.9703,
+    "projected_cost_per_1000_posts_usd": 0.2289,
+    "projected_cost_per_1000_posts_inr": 19.8,
     "pricing_reference": {
       "model": "gemini-2.5-flash",
       "thinking_budget": 0,
@@ -29,45 +29,45 @@
   },
   "distributions": {
     "by_role": {
-      "Other": 134,
-      "Operations & HR": 30,
-      "Sales & BD": 27,
-      "Product": 22,
-      "Marketing & Growth": 17,
-      "Software Engineering": 14,
-      "AI / ML": 12,
-      "Data & Analytics": 10,
-      "Design": 6,
-      "DevOps / Cloud": 3,
+      "Operations & HR": 37,
+      "Other": 34,
+      "Marketing & Growth": 18,
+      "Sales & BD": 16,
+      "Product": 14,
+      "Software Engineering": 12,
+      "Data & Analytics": 11,
+      "AI / ML": 10,
+      "Design": 5,
+      "DevOps / Cloud": 5,
       "QA / Testing": 1
     },
     "by_city": {
-      "Delhi NCR": 99,
-      "Bengaluru": 87,
-      "Other": 45,
-      "Mumbai": 25,
+      "Bengaluru": 118,
+      "Other": 19,
+      "Delhi NCR": 14,
       "Remote (India)": 5,
-      "Ahmedabad": 5,
-      "Hyderabad": 4,
-      "Chennai": 3,
-      "Pune": 3
+      "Mumbai": 3,
+      "Hyderabad": 2,
+      "Chennai": 1,
+      "Pune": 1
     },
     "by_experience": {
-      "Senior": 150,
-      "Fresher": 85,
-      "Mid-Level": 30,
+      "Senior": 95,
+      "Mid-Level": 42,
+      "Fresher": 15,
       "Internship": 11
     },
     "by_job_type": {
-      "Full-Time Fresher": 265,
+      "Full-Time Fresher": 152,
       "Internship": 11
     },
     "by_source": {
-      "Lever": 188,
       "Greenhouse": 67,
+      "Lever": 65,
+      "Boolean Dork (jobs.lever.co/paytm)": 15,
       "Ashby": 13,
-      "Boolean Dork (jobs.lever.co/meesho)": 6,
-      "Boolean Dork (jobs.ashbyhq.com/ramp)": 2
+      "Boolean Dork (jobs.ashbyhq.com/ramp)": 2,
+      "Boolean Dork (jobs.lever.co/meesho)": 1
     }
   }
 }
