@@ -1,15 +1,15 @@
 [
   {
-    "title": "Associate, Performance Marketing",
+    "title": "Associate Business Analyst",
     "company": "Razorpay",
     "raw_location": "Bengaluru",
-    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005",
-    "posted_at": "2026-12-07T07:44:33-05:00",
+    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761648005",
+    "posted_at": "2026-12-09T00:58:54-05:00",
     "source": "Greenhouse",
-    "id": "job-c37fa8ffabfa5536",
-    "role": "Marketing & Growth",
+    "id": "job-0a13cdc6b05516ed",
+    "role": "Data & Analytics",
     "city": "Bengaluru",
-    "experience": "Mid-Level",
+    "experience": "Fresher",
     "job_type": "Full-Time Fresher",
     "confidence": 0.95
   },
@@ -42,6 +42,20 @@
     "confidence": 0.92
   },
   {
+    "title": "Executive, Group Compliance",
+    "company": "Razorpay",
+    "raw_location": "Bengaluru",
+    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005",
+    "posted_at": "2026-12-08T07:54:18-05:00",
+    "source": "Greenhouse",
+    "id": "job-5f6178d710fd06d8",
+    "role": "Operations & HR",
+    "city": "Bengaluru",
+    "experience": "Mid-Level",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.85
+  },
+  {
     "title": "Lead Communication Designer",
     "company": "Razorpay",
     "raw_location": "Bengaluru",
@@ -68,6 +82,20 @@
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
     "confidence": 0.92
+  },
+  {
+    "title": "Manager, Enterprise Partnership",
+    "company": "Razorpay",
+    "raw_location": "Gurugram",
+    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005",
+    "posted_at": "2026-12-08T23:13:03-05:00",
+    "source": "Greenhouse",
+    "id": "job-8b17a855be5c9b76",
+    "role": "Sales & BD",
+    "city": "Delhi NCR",
+    "experience": "Senior",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.9
   },
   {
     "title": "Manager, Events Marketing",
@@ -143,8 +171,8 @@
     "title": "Senior Associate, Emerging Business",
     "company": "Razorpay",
     "raw_location": "Bengaluru",
-    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759467005",
-    "posted_at": "2026-12-02T01:57:03-05:00",
+    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759912005",
+    "posted_at": "2026-12-04T08:00:13-05:00",
     "source": "Greenhouse",
     "id": "job-0f044e7fa63e2b71",
     "role": "Sales & BD",
@@ -166,6 +194,20 @@
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
     "confidence": 0.92
+  },
+  {
+    "title": "Senior Manager, Key Accounts",
+    "company": "Razorpay",
+    "raw_location": "Bengaluru",
+    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761656005",
+    "posted_at": "2026-12-08T23:55:56-05:00",
+    "source": "Greenhouse",
+    "id": "job-171570e82a2e23ab",
+    "role": "Sales & BD",
+    "city": "Bengaluru",
+    "experience": "Senior",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.9
   },
   {
     "title": "Senior Product Manager",
@@ -266,6 +308,20 @@
     "confidence": 0.85
   },
   {
+    "title": "Manager - NBFC Compliance",
+    "company": "Groww",
+    "raw_location": "Bengaluru, India",
+    "apply_url": "https://job-boards.eu.greenhouse.io/groww/jobs/5059901101",
+    "posted_at": "2026-12-09T05:17:10-05:00",
+    "source": "Greenhouse",
+    "id": "job-fd2e2246104c8024",
+    "role": "Operations & HR",
+    "city": "Bengaluru",
+    "experience": "Senior",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.8
+  },
+  {
     "title": "Portfolio Specialist - Wealth",
     "company": "Groww",
     "raw_location": "Bengaluru-VTP, India",
@@ -336,20 +392,6 @@
     "confidence": 0.92
   },
   {
-    "title": "Account Manager - Performance Marketing - Search Ads",
-    "company": "InMobi",
-    "raw_location": "India",
-    "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8169105",
-    "posted_at": "2026-12-01T01:29:27-05:00",
-    "source": "Greenhouse",
-    "id": "job-2820ed011edbd123",
-    "role": "Marketing & Growth",
-    "city": "Remote (India)",
-    "experience": "Senior",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.92
-  },
-  {
     "title": "Applied Scientist III",
     "company": "InMobi",
     "raw_location": "Bangalore",
@@ -390,6 +432,20 @@
     "experience": "Fresher",
     "job_type": "Full-Time Fresher",
     "confidence": 0.92
+  },
+  {
+    "title": "Group Product Manager – Ads Intelligence Platform (ML)",
+    "company": "InMobi",
+    "raw_location": "Bengaluru",
+    "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8410783",
+    "posted_at": "2026-12-09T04:01:16-05:00",
+    "source": "Greenhouse",
+    "id": "job-0dd24467228d8d65",
+    "role": "Product",
+    "city": "Bengaluru",
+    "experience": "Senior",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.95
   },
   {
     "title": "Group Product Manager, CTV",
@@ -476,6 +532,20 @@
     "confidence": 0.92
   },
   {
+    "title": "Lead Client Growth Manager - Tokyo, Japan",
+    "company": "InMobi",
+    "raw_location": "Bengaluru",
+    "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8281290",
+    "posted_at": "2026-12-09T02:24:27-05:00",
+    "source": "Greenhouse",
+    "id": "job-a0b1011d93091a5f",
+    "role": "Sales & BD",
+    "city": "Bengaluru",
+    "experience": "Senior",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.85
+  },
+  {
     "title": "Lead - Deal desk, Global Revenue Services",
     "company": "InMobi",
     "raw_location": "Bangalore",
@@ -498,20 +568,6 @@
     "source": "Greenhouse",
     "id": "job-ccc79e66a0dae6d5",
     "role": "Other",
-    "city": "Bengaluru",
-    "experience": "Senior",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.92
-  },
-  {
-    "title": "Lead UX Designer",
-    "company": "InMobi",
-    "raw_location": "Bengaluru",
-    "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8076355",
-    "posted_at": "2026-12-01T01:29:27-05:00",
-    "source": "Greenhouse",
-    "id": "job-3153f755897d2d17",
-    "role": "Design",
     "city": "Bengaluru",
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
@@ -628,6 +684,34 @@
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
     "confidence": 0.92
+  },
+  {
+    "title": "Product Manager – Ads Data Platform",
+    "company": "InMobi",
+    "raw_location": "Bengaluru",
+    "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8410796",
+    "posted_at": "2026-12-09T04:06:15-05:00",
+    "source": "Greenhouse",
+    "id": "job-eb2db788320cc89f",
+    "role": "Product",
+    "city": "Bengaluru",
+    "experience": "Mid-Level",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.95
+  },
+  {
+    "title": "Product Manager- Ad Supply Platform",
+    "company": "InMobi",
+    "raw_location": "Bengaluru",
+    "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8410724",
+    "posted_at": "2026-12-09T04:09:12-05:00",
+    "source": "Greenhouse",
+    "id": "job-d99c3b0e3d10731e",
+    "role": "Product",
+    "city": "Bengaluru",
+    "experience": "Mid-Level",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.95
   },
   {
     "title": "Product Manager - Platform Engineering",
@@ -824,6 +908,20 @@
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
     "confidence": 0.92
+  },
+  {
+    "title": "Senior Product Manager- Ad Experiences Platform",
+    "company": "InMobi",
+    "raw_location": "Bengaluru",
+    "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8410755",
+    "posted_at": "2026-12-09T04:14:56-05:00",
+    "source": "Greenhouse",
+    "id": "job-321f3182ed5b92ac",
+    "role": "Product",
+    "city": "Bengaluru",
+    "experience": "Senior",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.95
   },
   {
     "title": "Senior Sales, InMobi Alliance - Ho Chi Minh City, Vietnam",
@@ -1036,6 +1134,20 @@
     "confidence": 0.92
   },
   {
+    "title": "Area Collection Manager - Manager - Lending Collections ( Frontend)",
+    "company": "Paytm",
+    "raw_location": "Hyderabad, Telangana",
+    "apply_url": "https://jobs.lever.co/paytm/8c290eb7-2f7a-40e3-9fae-f4e9b752dd85",
+    "posted_at": "2026-11-17T07:33:46.277000+00:00",
+    "source": "Lever",
+    "id": "job-6d453049121ec6a7",
+    "role": "Sales & BD",
+    "city": "Hyderabad",
+    "experience": "Mid-Level",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.9
+  },
+  {
     "title": "Area Collection Manager - Manager - Lending Collections (Frontend)",
     "company": "Paytm",
     "raw_location": "Patna, Bihar",
@@ -1066,16 +1178,16 @@
   {
     "title": "Area Collection Manager - Manager - Lending Collections (Frontend)",
     "company": "Paytm",
-    "raw_location": "Hyderabad, Telangana",
+    "raw_location": "Delhi-NCR",
     "apply_url": "https://jobs.lever.co/paytm/cf8e7e47-2871-405f-8e19-aa95fa5e6996",
     "posted_at": "2026-05-07T06:27:10.692000+00:00",
     "source": "Lever",
-    "id": "job-6d453049121ec6a7",
-    "role": "Sales & BD",
-    "city": "Hyderabad",
+    "id": "job-2f2b3df05d208943",
+    "role": "Operations & HR",
+    "city": "Delhi NCR",
     "experience": "Mid-Level",
     "job_type": "Full-Time Fresher",
-    "confidence": 0.9
+    "confidence": 0.8
   },
   {
     "title": "Area Collection Manager-  Manager -Jaipur - Lending Collections",
@@ -1384,20 +1496,6 @@
     "experience": "Mid-Level",
     "job_type": "Full-Time Fresher",
     "confidence": 0.9
-  },
-  {
-    "title": "Collection Manager - Team Lead - Lending Collections ( Frontend)",
-    "company": "Paytm",
-    "raw_location": "Delhi-NCR",
-    "apply_url": "https://jobs.lever.co/paytm/8c290eb7-2f7a-40e3-9fae-f4e9b752dd85",
-    "posted_at": "2026-11-17T07:33:46.277000+00:00",
-    "source": "Lever",
-    "id": "job-c20c7f3884797f21",
-    "role": "Sales & BD",
-    "city": "Delhi NCR",
-    "experience": "Senior",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.85
   },
   {
     "title": "Collection Manager - Team Lead- Lending Collections (Vellore)",
@@ -1886,20 +1984,6 @@
     "role": "Marketing & Growth",
     "city": "Delhi NCR",
     "experience": "Senior",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.85
-  },
-  {
-    "title": "Growth Management- User Growth I Exp- 4- 6 Years",
-    "company": "Paytm",
-    "raw_location": "Noida, Uttar Pradesh",
-    "apply_url": "https://jobs.lever.co/paytm/0eca6c8b-e855-415c-bf59-f26cb2d1ed44",
-    "posted_at": "2026-11-03T10:42:48.156000+00:00",
-    "source": "Lever",
-    "id": "job-24184ac26b32d15f",
-    "role": "Marketing & Growth",
-    "city": "Delhi NCR",
-    "experience": "Mid-Level",
     "job_type": "Full-Time Fresher",
     "confidence": 0.85
   },
@@ -2436,6 +2520,20 @@
     "confidence": 0.9
   },
   {
+    "title": "PPSL - Product Management - P4B (Experience : 6-9 yrs)",
+    "company": "Paytm",
+    "raw_location": "Noida, Uttar Pradesh",
+    "apply_url": "https://jobs.lever.co/paytm/82d0e251-cf63-42dc-afd8-5bc26be330c7",
+    "posted_at": "2026-12-08T19:26:46.964000+00:00",
+    "source": "Lever",
+    "id": "job-768f6c720cabdfb0",
+    "role": "Product",
+    "city": "Delhi NCR",
+    "experience": "Senior",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.95
+  },
+  {
     "title": "Process Trainer - Team Lead - LRM",
     "company": "Paytm",
     "raw_location": "Chandigarh, Punjab",
@@ -2520,6 +2618,20 @@
     "confidence": 0.92
   },
   {
+    "title": "Product Design Intern - Growth & Communication",
+    "company": "Paytm",
+    "raw_location": "Noida, Uttar Pradesh",
+    "apply_url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
+    "posted_at": "2026-12-09T06:29:32.665000+00:00",
+    "source": "Lever",
+    "id": "job-7061714f9f3f9df6",
+    "role": "Design",
+    "city": "Delhi NCR",
+    "experience": "Internship",
+    "job_type": "Internship",
+    "confidence": 0.99
+  },
+  {
     "title": "Product Management -  UPI Growth",
     "company": "Paytm",
     "raw_location": "Noida, Uttar Pradesh",
@@ -2590,6 +2702,20 @@
     "confidence": 0.95
   },
   {
+    "title": "Product Management - Lending Product (LMS) | Experience : 5 -12 yrs",
+    "company": "Paytm",
+    "raw_location": "Noida, Uttar Pradesh",
+    "apply_url": "https://jobs.lever.co/paytm/75992181-c0d0-44e7-805a-6dddfd0fe23b",
+    "posted_at": "2026-04-04T13:44:31.842000+00:00",
+    "source": "Lever",
+    "id": "job-e7cf8740b0b6c6c9",
+    "role": "Product",
+    "city": "Delhi NCR",
+    "experience": "Senior",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.95
+  },
+  {
     "title": "Product Management - Lending Product | Experience : 4 -8 yrs",
     "company": "Paytm",
     "raw_location": "Noida, Uttar Pradesh",
@@ -2600,20 +2726,6 @@
     "role": "Product",
     "city": "Delhi NCR",
     "experience": "Mid-Level",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.95
-  },
-  {
-    "title": "Product Management - Lending Product | Experience : 5 -12 yrs",
-    "company": "Paytm",
-    "raw_location": "Noida, Uttar Pradesh",
-    "apply_url": "https://jobs.lever.co/paytm/75992181-c0d0-44e7-805a-6dddfd0fe23b",
-    "posted_at": "2026-04-04T13:44:31.842000+00:00",
-    "source": "Lever",
-    "id": "job-2c76032161dd13a6",
-    "role": "Product",
-    "city": "Delhi NCR",
-    "experience": "Senior",
     "job_type": "Full-Time Fresher",
     "confidence": 0.95
   },
@@ -3738,6 +3850,20 @@
     "confidence": 0.85
   },
   {
+    "title": "Deputy Manager - Treasury",
+    "company": "Meesho",
+    "raw_location": "Bangalore, Karnataka",
+    "apply_url": "https://jobs.lever.co/meesho/6344c11f-a316-4532-8bba-6241e9532962",
+    "posted_at": "2026-12-09T07:14:46.712000+00:00",
+    "source": "Lever",
+    "id": "job-368103c80b82654a",
+    "role": "Operations & HR",
+    "city": "Bengaluru",
+    "experience": "Mid-Level",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.85
+  },
+  {
     "title": "Deputy Manager- FP&A",
     "company": "Meesho",
     "raw_location": "Bangalore, Karnataka",
@@ -4382,6 +4508,20 @@
     "confidence": 0.9
   },
   {
+    "title": "lending partnerships",
+    "company": "CRED",
+    "raw_location": "bengaluru",
+    "apply_url": "https://jobs.lever.co/cred/8a9aaa64-fddd-4369-80f5-44f9bfd463ed",
+    "posted_at": "2026-12-09T10:16:13.891000+00:00",
+    "source": "Lever",
+    "id": "job-56b1a219eda9dd4a",
+    "role": "Sales & BD",
+    "city": "Bengaluru",
+    "experience": "Mid-Level",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.8
+  },
+  {
     "title": "product design",
     "company": "CRED",
     "raw_location": "bengaluru",
@@ -4450,6 +4590,20 @@
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
     "confidence": 0.92
+  },
+  {
+    "title": "Product Analyst",
+    "company": "Headout",
+    "raw_location": "Bengaluru",
+    "apply_url": "https://jobs.ashbyhq.com/headout/12182874-e512-405c-8851-13931a5b4c69",
+    "posted_at": "2026-12-08T11:26:59.597+00:00",
+    "source": "Ashby",
+    "id": "job-38826d4c95786fdb",
+    "role": "Product",
+    "city": "Bengaluru",
+    "experience": "Mid-Level",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.9
   },
   {
     "title": "Business Development Manager, China",
@@ -4554,7 +4708,7 @@
     "company": "Ramp",
     "raw_location": "Remote (US)",
     "apply_url": "https://jobs.ashbyhq.com/ramp/a9cb5fd3-1acb-474e-ab7c-b811eeb5b0c2",
-    "posted_at": "2026-12-08T11:10:41.628926+00:00",
+    "posted_at": "2026-12-09T11:53:40.321839+00:00",
     "source": "Boolean Dork (jobs.ashbyhq.com/ramp)",
     "id": "job-40630b02ae9e1f92",
     "role": "Software Engineering",
@@ -4568,7 +4722,7 @@
     "company": "Ramp",
     "raw_location": "Remote (US)",
     "apply_url": "https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-    "posted_at": "2026-12-08T11:10:41.628928+00:00",
+    "posted_at": "2026-12-09T11:53:40.321841+00:00",
     "source": "Boolean Dork (jobs.ashbyhq.com/ramp)",
     "id": "job-5e63939afc66b8bf",
     "role": "Software Engineering",
@@ -4582,7 +4736,7 @@
     "company": "Meesho",
     "raw_location": "Bangalore, Karnataka",
     "apply_url": "https://jobs.lever.co/meesho/3d5bf582-493f-4298-b7de-e42a7d58a358",
-    "posted_at": "2026-12-08T11:10:41.628945+00:00",
+    "posted_at": "2026-12-09T11:53:40.321860+00:00",
     "source": "Boolean Dork (jobs.lever.co/meesho)",
     "id": "job-94a53df178a401ca",
     "role": "AI / ML",
