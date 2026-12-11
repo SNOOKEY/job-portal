@@ -1,19 +1,5 @@
 [
   {
-    "title": "Associate Manager, HRBP",
-    "company": "Razorpay",
-    "raw_location": "Bengaluru",
-    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4755657005",
-    "posted_at": "2026-12-10T03:42:17-05:00",
-    "source": "Greenhouse",
-    "id": "job-2e8733a730c12ae1",
-    "role": "Operations & HR",
-    "city": "Bengaluru",
-    "experience": "Mid-Level",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.95
-  },
-  {
     "title": "Communication Designer",
     "company": "Razorpay",
     "raw_location": "Bengaluru",
@@ -84,20 +70,6 @@
     "confidence": 0.92
   },
   {
-    "title": "Manager, Agency Sales",
-    "company": "Razorpay",
-    "raw_location": "Gurugram",
-    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4756464005",
-    "posted_at": "2026-12-10T08:56:40-05:00",
-    "source": "Greenhouse",
-    "id": "job-2c0dc51006429440",
-    "role": "Sales & BD",
-    "city": "Delhi NCR",
-    "experience": "Mid-Level",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.9
-  },
-  {
     "title": "Manager, Events Marketing",
     "company": "Razorpay",
     "raw_location": "Malaysia",
@@ -138,20 +110,6 @@
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
     "confidence": 0.92
-  },
-  {
-    "title": "Product Manager I",
-    "company": "Razorpay",
-    "raw_location": "Bengaluru",
-    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005",
-    "posted_at": "2026-12-10T05:54:26-05:00",
-    "source": "Greenhouse",
-    "id": "job-d03165e7b23214b8",
-    "role": "Product",
-    "city": "Bengaluru",
-    "experience": "Fresher",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.9
   },
   {
     "title": "Product Manager II",
@@ -241,8 +199,8 @@
     "title": "Senior Associate, Emerging Business",
     "company": "Razorpay",
     "raw_location": "Bengaluru",
-    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759912005",
-    "posted_at": "2026-12-04T08:00:13-05:00",
+    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759906005",
+    "posted_at": "2026-12-09T06:25:47-05:00",
     "source": "Greenhouse",
     "id": "job-0f044e7fa63e2b71",
     "role": "Sales & BD",
@@ -266,32 +224,18 @@
     "confidence": 0.92
   },
   {
-    "title": "Senior Executive, Finance",
-    "company": "Razorpay",
-    "raw_location": "Bengaluru",
-    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762396005",
-    "posted_at": "2026-12-10T03:06:50-05:00",
-    "source": "Greenhouse",
-    "id": "job-8daf4a01764545c2",
-    "role": "Operations & HR",
-    "city": "Bengaluru",
-    "experience": "Mid-Level",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.85
-  },
-  {
     "title": "Senior Manager, Key Accounts",
     "company": "Razorpay",
-    "raw_location": "Bengaluru",
+    "raw_location": "Mumbai",
     "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761656005",
-    "posted_at": "2026-12-08T23:55:56-05:00",
+    "posted_at": "2026-12-11T02:46:46-05:00",
     "source": "Greenhouse",
-    "id": "job-171570e82a2e23ab",
+    "id": "job-a7746d7aa4f20279",
     "role": "Sales & BD",
-    "city": "Bengaluru",
+    "city": "Mumbai",
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
-    "confidence": 0.9
+    "confidence": 0.95
   },
   {
     "title": "Senior Product Manager",
@@ -564,7 +508,7 @@
     "company": "InMobi",
     "raw_location": "Bangalore",
     "apply_url": "https://job-boards.greenhouse.io/inmobi/jobs/8027959",
-    "posted_at": "2026-12-01T01:29:27-05:00",
+    "posted_at": "2026-12-11T08:01:25-05:00",
     "source": "Greenhouse",
     "id": "job-7d8a77afa10198d2",
     "role": "Other",
@@ -1708,20 +1652,6 @@
     "confidence": 0.95
   },
   {
-    "title": "CST - Executive/Associate - Paytm Travel (Flights)",
-    "company": "Paytm",
-    "raw_location": "Bengaluru, Karnataka",
-    "apply_url": "https://jobs.lever.co/paytm/74ce5d90-26b5-41b5-81dc-2ba5b862da60",
-    "posted_at": "2026-04-21T08:05:56.287000+00:00",
-    "source": "Lever",
-    "id": "job-8387abd5b8f823a6",
-    "role": "Operations & HR",
-    "city": "Bengaluru",
-    "experience": "Fresher",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.95
-  },
-  {
     "title": "Customer Support Associate",
     "company": "Paytm",
     "raw_location": "Mumbai, Maharashtra",
@@ -2014,6 +1944,20 @@
     "experience": "Mid-Level",
     "job_type": "Full-Time Fresher",
     "confidence": 0.85
+  },
+  {
+    "title": "Growth Management - UPI I Exp- 4- 6 Years",
+    "company": "Paytm",
+    "raw_location": "Noida, Uttar Pradesh",
+    "apply_url": "https://jobs.lever.co/paytm/614d9461-12d7-4fb5-b57b-7c8d7351534c",
+    "posted_at": "2026-12-08T12:57:42.198000+00:00",
+    "source": "Lever",
+    "id": "job-501d27f6f8759ab2",
+    "role": "Marketing & Growth",
+    "city": "Delhi NCR",
+    "experience": "Senior",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.95
   },
   {
     "title": "Growth Management & Analytics- Recharges & Utilities I Exp- 4-6 Years",
@@ -4536,20 +4480,6 @@
     "confidence": 0.95
   },
   {
-    "title": "regional collection manager (Delhi) - flows",
-    "company": "CRED",
-    "raw_location": "delhi",
-    "apply_url": "https://jobs.lever.co/cred/35183d20-b929-4d86-a7d5-0ae283171da4",
-    "posted_at": "2026-12-08T10:40:04.726000+00:00",
-    "source": "Lever",
-    "id": "job-36697a3604e30fea",
-    "role": "Operations & HR",
-    "city": "Delhi NCR",
-    "experience": "Senior",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.85
-  },
-  {
     "title": "Engineering Manager",
     "company": "Headout",
     "raw_location": "Bengaluru",
@@ -4708,7 +4638,7 @@
     "company": "Ramp",
     "raw_location": "Remote (US)",
     "apply_url": "https://jobs.ashbyhq.com/ramp/a9cb5fd3-1acb-474e-ab7c-b811eeb5b0c2",
-    "posted_at": "2026-12-10T14:47:36.403113+00:00",
+    "posted_at": "2026-12-11T15:38:31.161045+00:00",
     "source": "Boolean Dork (jobs.ashbyhq.com/ramp)",
     "id": "job-40630b02ae9e1f92",
     "role": "Software Engineering",
@@ -4722,7 +4652,7 @@
     "company": "Ramp",
     "raw_location": "Remote (US)",
     "apply_url": "https://jobs.ashbyhq.com/ramp/939892e5-5273-4bfc-8c41-a6c51cabb228",
-    "posted_at": "2026-12-10T14:47:36.403116+00:00",
+    "posted_at": "2026-12-11T15:38:31.161047+00:00",
     "source": "Boolean Dork (jobs.ashbyhq.com/ramp)",
     "id": "job-5e63939afc66b8bf",
     "role": "Software Engineering",
@@ -4736,7 +4666,7 @@
     "company": "Meesho",
     "raw_location": "Bangalore, Karnataka",
     "apply_url": "https://jobs.lever.co/meesho/3d5bf582-493f-4298-b7de-e42a7d58a358",
-    "posted_at": "2026-12-10T14:47:36.403148+00:00",
+    "posted_at": "2026-12-11T15:38:31.161067+00:00",
     "source": "Boolean Dork (jobs.lever.co/meesho)",
     "id": "job-94a53df178a401ca",
     "role": "AI / ML",
