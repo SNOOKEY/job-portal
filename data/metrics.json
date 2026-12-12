@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-11T15:38:33.594450+00:00",
-  "duration_seconds": 15.54,
+  "timestamp": "2026-12-12T15:01:10.595896+00:00",
+  "duration_seconds": 38.21,
   "pipeline_status": "success",
   "counts": {
-    "raw_fetched": 370,
+    "raw_fetched": 369,
     "duplicates_removed": 36,
-    "unique_active_jobs": 334
+    "unique_active_jobs": 333
   },
   "cost_and_tokens": {
     "tagging_mode": "gemini-2.5-flash (thinking budget: 0)",
-    "total_posts_live": 334,
-    "delta_cached_posts": 332,
-    "newly_tagged_posts": 2,
-    "input_tokens": 700,
-    "output_tokens": 131,
-    "total_tokens": 831,
-    "run_cost_usd": 0.000538,
-    "run_cost_inr": 0.0465,
-    "projected_cost_per_1000_posts_usd": 0.2687,
-    "projected_cost_per_1000_posts_inr": 23.25,
+    "total_posts_live": 333,
+    "delta_cached_posts": 333,
+    "newly_tagged_posts": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "run_cost_usd": 0.0,
+    "run_cost_inr": 0.0,
+    "projected_cost_per_1000_posts_usd": 0.1295,
+    "projected_cost_per_1000_posts_inr": 11.2,
     "pricing_reference": {
       "model": "gemini-2.5-flash",
       "thinking_budget": 0,
@@ -31,8 +31,8 @@
     "by_role": {
       "Operations & HR": 107,
       "Sales & BD": 64,
-      "Product": 38,
       "Marketing & Growth": 37,
+      "Product": 37,
       "Other": 32,
       "Data & Analytics": 16,
       "Software Engineering": 12,
@@ -42,7 +42,7 @@
       "QA / Testing": 2
     },
     "by_city": {
-      "Bengaluru": 135,
+      "Bengaluru": 134,
       "Delhi NCR": 106,
       "Other": 43,
       "Mumbai": 30,
@@ -54,18 +54,18 @@
     },
     "by_experience": {
       "Senior": 148,
-      "Mid-Level": 146,
+      "Mid-Level": 145,
       "Fresher": 29,
       "Internship": 11
     },
     "by_job_type": {
-      "Full-Time Fresher": 323,
+      "Full-Time Fresher": 322,
       "Internship": 11
     },
     "by_source": {
       "Lever": 245,
       "Greenhouse": 75,
-      "Ashby": 11,
+      "Ashby": 10,
       "Boolean Dork (jobs.ashbyhq.com/ramp)": 2,
       "Boolean Dork (jobs.lever.co/meesho)": 1
     }
