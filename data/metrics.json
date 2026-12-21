@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-20T05:31:08.116224+00:00",
-  "duration_seconds": 17.8,
+  "timestamp": "2026-12-21T06:06:12.709546+00:00",
+  "duration_seconds": 28.34,
   "pipeline_status": "success",
   "counts": {
     "raw_fetched": 373,
@@ -10,15 +10,15 @@
   "cost_and_tokens": {
     "tagging_mode": "gemini-2.5-flash (thinking budget: 0)",
     "total_posts_live": 336,
-    "delta_cached_posts": 336,
-    "newly_tagged_posts": 0,
-    "input_tokens": 0,
-    "output_tokens": 0,
-    "total_tokens": 0,
-    "run_cost_usd": 0.0,
-    "run_cost_inr": 0.0,
-    "projected_cost_per_1000_posts_usd": 0.1295,
-    "projected_cost_per_1000_posts_inr": 11.2,
+    "delta_cached_posts": 333,
+    "newly_tagged_posts": 3,
+    "input_tokens": 760,
+    "output_tokens": 252,
+    "total_tokens": 1012,
+    "run_cost_usd": 0.000858,
+    "run_cost_inr": 0.0742,
+    "projected_cost_per_1000_posts_usd": 0.286,
+    "projected_cost_per_1000_posts_inr": 24.74,
     "pricing_reference": {
       "model": "gemini-2.5-flash",
       "thinking_budget": 0,
@@ -29,11 +29,11 @@
   },
   "distributions": {
     "by_role": {
-      "Operations & HR": 104,
+      "Operations & HR": 106,
       "Other": 75,
       "Sales & BD": 40,
-      "Product": 37,
-      "Marketing & Growth": 28,
+      "Product": 36,
+      "Marketing & Growth": 27,
       "Data & Analytics": 14,
       "Software Engineering": 11,
       "DevOps / Cloud": 9,
@@ -42,9 +42,9 @@
       "QA / Testing": 2
     },
     "by_city": {
-      "Bengaluru": 140,
-      "Delhi NCR": 99,
-      "Other": 47,
+      "Bengaluru": 137,
+      "Delhi NCR": 100,
+      "Other": 49,
       "Mumbai": 31,
       "Hyderabad": 7,
       "Ahmedabad": 5,
@@ -53,8 +53,8 @@
       "Pune": 2
     },
     "by_experience": {
-      "Senior": 144,
-      "Mid-Level": 119,
+      "Senior": 143,
+      "Mid-Level": 120,
       "Fresher": 62,
       "Internship": 11
     },
@@ -63,8 +63,8 @@
       "Internship": 11
     },
     "by_source": {
-      "Lever": 253,
-      "Greenhouse": 71,
+      "Lever": 255,
+      "Greenhouse": 69,
       "Ashby": 10,
       "Boolean Dork (jobs.ashbyhq.com/ramp)": 1,
       "Boolean Dork (jobs.lever.co/meesho)": 1
