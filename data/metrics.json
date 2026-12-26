@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-25T06:50:26.200599+00:00",
-  "duration_seconds": 77.61,
+  "timestamp": "2026-12-26T06:31:16.388229+00:00",
+  "duration_seconds": 34.76,
   "pipeline_status": "success",
   "counts": {
     "raw_fetched": 364,
@@ -10,15 +10,15 @@
   "cost_and_tokens": {
     "tagging_mode": "gemini-2.5-flash (thinking budget: 0)",
     "total_posts_live": 331,
-    "delta_cached_posts": 162,
-    "newly_tagged_posts": 169,
-    "input_tokens": 15312,
-    "output_tokens": 13675,
-    "total_tokens": 28987,
-    "run_cost_usd": 0.038781,
-    "run_cost_inr": 3.3546,
-    "projected_cost_per_1000_posts_usd": 0.2295,
-    "projected_cost_per_1000_posts_inr": 19.85,
+    "delta_cached_posts": 330,
+    "newly_tagged_posts": 1,
+    "input_tokens": 634,
+    "output_tokens": 94,
+    "total_tokens": 728,
+    "run_cost_usd": 0.000425,
+    "run_cost_inr": 0.0368,
+    "projected_cost_per_1000_posts_usd": 0.4252,
+    "projected_cost_per_1000_posts_inr": 36.78,
     "pricing_reference": {
       "model": "gemini-2.5-flash",
       "thinking_budget": 0,
