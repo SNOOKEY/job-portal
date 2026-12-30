@@ -1,19 +1,5 @@
 [
   {
-    "title": "Analyst, Financial Operations",
-    "company": "Razorpay",
-    "raw_location": "Bengaluru",
-    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759115005",
-    "posted_at": "2026-12-22T07:29:15-05:00",
-    "source": "Greenhouse",
-    "id": "job-02891c790c2566ca",
-    "role": "Operations & HR",
-    "city": "Bengaluru",
-    "experience": "Mid-Level",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.85
-  },
-  {
     "title": "Associate Manager, Banking Alliances",
     "company": "Razorpay",
     "raw_location": "Gurugram",
@@ -46,7 +32,7 @@
     "company": "Razorpay",
     "raw_location": "Bengaluru",
     "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4766159005",
-    "posted_at": "2026-12-29T01:08:52-05:00",
+    "posted_at": "2026-12-30T01:32:18-05:00",
     "source": "Greenhouse",
     "id": "job-b02130099d6e92f2",
     "role": "Data & Analytics",
@@ -238,6 +224,20 @@
     "confidence": 0.95
   },
   {
+    "title": "Product Manager II - Rize",
+    "company": "Razorpay",
+    "raw_location": "Bengaluru",
+    "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005",
+    "posted_at": "2026-12-29T04:32:46-05:00",
+    "source": "Greenhouse",
+    "id": "job-48d31cbe3cc3702a",
+    "role": "Product",
+    "city": "Bengaluru",
+    "experience": "Mid-Level",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.95
+  },
+  {
     "title": "Product Marketing Manager ll",
     "company": "Razorpay",
     "raw_location": "Bengaluru",
@@ -312,7 +312,7 @@
     "company": "Razorpay",
     "raw_location": "Bengaluru",
     "apply_url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
-    "posted_at": "2026-12-29T01:43:19-05:00",
+    "posted_at": "2026-12-30T00:40:51-05:00",
     "source": "Greenhouse",
     "id": "job-40401ed9f751beca",
     "role": "Software Engineering",
@@ -2116,6 +2116,20 @@
   {
     "title": "KAM -Manager - Paytm Ads",
     "company": "Paytm",
+    "raw_location": "Bengaluru, Karnataka",
+    "apply_url": "https://jobs.lever.co/paytm/3bdc952b-d9f0-4083-a85d-ddddc3220143",
+    "posted_at": "2026-12-29T13:03:48.844000+00:00",
+    "source": "Lever",
+    "id": "job-98820312f39ecbc4",
+    "role": "Sales & BD",
+    "city": "Bengaluru",
+    "experience": "Mid-Level",
+    "job_type": "Full-Time Fresher",
+    "confidence": 0.85
+  },
+  {
+    "title": "KAM -Manager - Paytm Ads",
+    "company": "Paytm",
     "raw_location": "Chennai, Tamil Nadu",
     "apply_url": "https://jobs.lever.co/paytm/e0c37d78-8cb9-4172-bcf2-fada0f9a2811",
     "posted_at": "2026-09-08T11:38:28.733000+00:00",
@@ -2604,18 +2618,18 @@
     "confidence": 0.95
   },
   {
-    "title": "Product Management - Lending Product(Flexi loan) | Experience : 3 -6 yrs",
+    "title": "Product Management - Lending Product(Flexi EMI) | Experience : 3 -6 yrs",
     "company": "Paytm",
     "raw_location": "Bengaluru, Karnataka",
     "apply_url": "https://jobs.lever.co/paytm/ad86b3f8-98f6-4bbe-b36e-46bd33308f0a",
     "posted_at": "2026-12-21T20:23:34.894000+00:00",
     "source": "Lever",
-    "id": "job-2107c0062c2ffaa2",
+    "id": "job-bd3f97939704cc03",
     "role": "Product",
     "city": "Bengaluru",
     "experience": "Mid-Level",
     "job_type": "Full-Time Fresher",
-    "confidence": 0.95
+    "confidence": 0.98
   },
   {
     "title": "Product Management - Payment Product | Experience : 5-8 yrs",
@@ -3092,20 +3106,6 @@
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
     "confidence": 0.85
-  },
-  {
-    "title": "Service Operation - Associate",
-    "company": "Paytm",
-    "raw_location": "Noida, Uttar Pradesh",
-    "apply_url": "https://jobs.lever.co/paytm/21b116ee-3e3b-4abe-a104-31f2a456ca4d",
-    "posted_at": "2026-12-04T06:05:04.610000+00:00",
-    "source": "Lever",
-    "id": "job-3dbbee324f89fcfc",
-    "role": "Operations & HR",
-    "city": "Delhi NCR",
-    "experience": "Fresher",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.9
   },
   {
     "title": "Social Media Escalations (Support) - Team Lead / Assistant Manager - Travel CST",
@@ -3668,20 +3668,6 @@
     "confidence": 0.85
   },
   {
-    "title": "Cluster Head - Security & Investigation",
-    "company": "Meesho",
-    "raw_location": "Hyderabad, Telangana",
-    "apply_url": "https://jobs.lever.co/meesho/ccbd7b1c-35e5-4eee-a7cb-5704eed09897",
-    "posted_at": "2026-11-13T08:57:13.837000+00:00",
-    "source": "Lever",
-    "id": "job-5aed08d0b4e95b63",
-    "role": "Operations & HR",
-    "city": "Hyderabad",
-    "experience": "Mid-Level",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.85
-  },
-  {
     "title": "Cluster Head -Last Mile -Mumbai",
     "company": "Meesho",
     "raw_location": "Mumbai, Maharashtra",
@@ -3804,20 +3790,6 @@
     "role": "DevOps / Cloud",
     "city": "Bengaluru",
     "experience": "Senior",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.9
-  },
-  {
-    "title": "Executive Assistant",
-    "company": "Meesho",
-    "raw_location": "Bangalore, Karnataka",
-    "apply_url": "https://jobs.lever.co/meesho/93e6d880-d65e-4764-b280-8ea2eb85b7c7",
-    "posted_at": "2026-11-24T05:22:49.073000+00:00",
-    "source": "Lever",
-    "id": "job-23c2a8207d58646b",
-    "role": "Operations & HR",
-    "city": "Bengaluru",
-    "experience": "Mid-Level",
     "job_type": "Full-Time Fresher",
     "confidence": 0.9
   },
@@ -4396,34 +4368,6 @@
     "confidence": 0.85
   },
   {
-    "title": "associate legal counsel",
-    "company": "CRED",
-    "raw_location": "bengaluru",
-    "apply_url": "https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20",
-    "posted_at": "2026-12-10T09:21:48.545000+00:00",
-    "source": "Lever",
-    "id": "job-2c54d4e0eef9cad9",
-    "role": "Other",
-    "city": "Bengaluru",
-    "experience": "Mid-Level",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.85
-  },
-  {
-    "title": "business analyst – business finance, strategy, and ir",
-    "company": "CRED",
-    "raw_location": "bengaluru",
-    "apply_url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
-    "posted_at": "2026-12-11T09:51:03.673000+00:00",
-    "source": "Lever",
-    "id": "job-fcbaddbef1a94d0a",
-    "role": "Data & Analytics",
-    "city": "Bengaluru",
-    "experience": "Mid-Level",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.9
-  },
-  {
     "title": "CRED store- growth and traffic",
     "company": "CRED",
     "raw_location": "bengaluru",
@@ -4478,20 +4422,6 @@
     "experience": "Senior",
     "job_type": "Full-Time Fresher",
     "confidence": 0.9
-  },
-  {
-    "title": "product design",
-    "company": "CRED",
-    "raw_location": "bengaluru",
-    "apply_url": "https://jobs.lever.co/cred/70783f5e-1264-4149-b165-bd3b72854da8",
-    "posted_at": "2026-11-06T09:00:38.060000+00:00",
-    "source": "Lever",
-    "id": "job-deffec9b4b86b463",
-    "role": "Design",
-    "city": "Bengaluru",
-    "experience": "Mid-Level",
-    "job_type": "Full-Time Fresher",
-    "confidence": 0.95
   },
   {
     "title": "regional collection manager (Delhi) - flows",
@@ -4680,7 +4610,7 @@
     "company": "Ramp",
     "raw_location": "Remote (US)",
     "apply_url": "https://jobs.ashbyhq.com/ramp/a9cb5fd3-1acb-474e-ab7c-b811eeb5b0c2",
-    "posted_at": "2026-12-29T07:35:30.757809+00:00",
+    "posted_at": "2026-12-30T07:03:42.421849+00:00",
     "source": "Boolean Dork (jobs.ashbyhq.com/ramp)",
     "id": "job-40630b02ae9e1f92",
     "role": "Software Engineering",
@@ -4694,7 +4624,7 @@
     "company": "Meesho",
     "raw_location": "Bangalore, Karnataka",
     "apply_url": "https://jobs.lever.co/meesho/3d5bf582-493f-4298-b7de-e42a7d58a358",
-    "posted_at": "2026-12-29T07:35:30.757826+00:00",
+    "posted_at": "2026-12-30T07:03:42.421868+00:00",
     "source": "Boolean Dork (jobs.lever.co/meesho)",
     "id": "job-94a53df178a401ca",
     "role": "AI / ML",
