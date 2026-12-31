@@ -1,24 +1,24 @@
 {
-  "timestamp": "2026-12-30T07:03:51.300161+00:00",
-  "duration_seconds": 35.07,
+  "timestamp": "2026-12-31T07:07:32.438413+00:00",
+  "duration_seconds": 22.05,
   "pipeline_status": "success",
   "counts": {
-    "raw_fetched": 363,
-    "duplicates_removed": 32,
-    "unique_active_jobs": 331
+    "raw_fetched": 357,
+    "duplicates_removed": 31,
+    "unique_active_jobs": 326
   },
   "cost_and_tokens": {
     "tagging_mode": "gemini-2.5-flash (thinking budget: 0)",
-    "total_posts_live": 331,
-    "delta_cached_posts": 328,
+    "total_posts_live": 326,
+    "delta_cached_posts": 323,
     "newly_tagged_posts": 3,
-    "input_tokens": 768,
-    "output_tokens": 255,
-    "total_tokens": 1023,
-    "run_cost_usd": 0.000868,
-    "run_cost_inr": 0.0751,
-    "projected_cost_per_1000_posts_usd": 0.2893,
-    "projected_cost_per_1000_posts_inr": 25.02,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "run_cost_usd": 0.0,
+    "run_cost_inr": 0.0,
+    "projected_cost_per_1000_posts_usd": 0.0,
+    "projected_cost_per_1000_posts_inr": 0.0,
     "pricing_reference": {
       "model": "gemini-2.5-flash",
       "thinking_budget": 0,
@@ -30,20 +30,20 @@
   "distributions": {
     "by_role": {
       "Operations & HR": 115,
-      "Product": 47,
       "Sales & BD": 44,
-      "Other": 38,
+      "Product": 44,
+      "Other": 41,
       "Marketing & Growth": 32,
-      "Data & Analytics": 19,
+      "Data & Analytics": 18,
       "DevOps / Cloud": 10,
-      "Software Engineering": 10,
-      "AI / ML": 10,
-      "Design": 4,
+      "Software Engineering": 9,
+      "AI / ML": 9,
+      "Design": 2,
       "QA / Testing": 2
     },
     "by_city": {
-      "Bengaluru": 138,
-      "Delhi NCR": 102,
+      "Bengaluru": 131,
+      "Delhi NCR": 104,
       "Other": 44,
       "Mumbai": 31,
       "Ahmedabad": 5,
@@ -53,18 +53,18 @@
       "Pune": 1
     },
     "by_experience": {
-      "Mid-Level": 155,
-      "Senior": 140,
-      "Fresher": 27,
+      "Mid-Level": 150,
+      "Senior": 138,
+      "Fresher": 29,
       "Internship": 9
     },
     "by_job_type": {
-      "Full-Time Fresher": 322,
+      "Full-Time Fresher": 317,
       "Internship": 9
     },
     "by_source": {
-      "Lever": 249,
-      "Greenhouse": 70,
+      "Lever": 250,
+      "Greenhouse": 64,
       "Ashby": 10,
       "Boolean Dork (jobs.ashbyhq.com/ramp)": 1,
       "Boolean Dork (jobs.lever.co/meesho)": 1
